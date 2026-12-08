@@ -16,23 +16,23 @@ class Ptyro < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nealhardesty/ptyro/releases/download/v0.0.102/ptyro-0.0.102-aarch64-apple-darwin.tar.gz"
-      sha256 "409004f7bd70a93474be2863c9360ab8b846ca90f4c27cd0dddff247d54bba9a"
+      url "https://github.com/nealhardesty/ptyro/releases/download/v0.0.104/ptyro-0.0.104-aarch64-apple-darwin.tar.gz"
+      sha256 "5a24bd8f0e0115d3ef248b0c5ae4edf765072d9bdc91958f203fd0e7408d2d85"
     end
     on_intel do
-      url "https://github.com/nealhardesty/ptyro/releases/download/v0.0.102/ptyro-0.0.102-x86_64-apple-darwin.tar.gz"
-      sha256 "a405eff6d1038a6b5d90bb358e63bd42b0d20910681d5f600b27eda89ec4af52"
+      url "https://github.com/nealhardesty/ptyro/releases/download/v0.0.104/ptyro-0.0.104-x86_64-apple-darwin.tar.gz"
+      sha256 "2e81c2d49b854b1c8f2d3e6b25813084082af7b1cdeaab203cfd443fbfd52e8e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nealhardesty/ptyro/releases/download/v0.0.102/ptyro-0.0.102-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "836f326971d1bc3767df32f30aec9204c8365584cc75e58159d3bb8d07db690e"
+      url "https://github.com/nealhardesty/ptyro/releases/download/v0.0.104/ptyro-0.0.104-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1fb34b46a0b88b10cfa3a03bd647b2bbff5d336c53ba06c1e1ff18cd29513d51"
     end
     on_intel do
-      url "https://github.com/nealhardesty/ptyro/releases/download/v0.0.102/ptyro-0.0.102-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d84854b097d475b092251f51134a12414cfb47339e1a9caf22065ae79b540318"
+      url "https://github.com/nealhardesty/ptyro/releases/download/v0.0.104/ptyro-0.0.104-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "74b5da8949916d10a1904a06cfc4cc28eb8469d69414e1e1b02f1e1fa0891e2a"
     end
   end
 
